@@ -1,0 +1,6 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+*.tfvars
+terraform/envs/dev/values-dev.yaml

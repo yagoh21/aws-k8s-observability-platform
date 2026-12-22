@@ -1,3 +1,4 @@
+<img width="1280" height="720" alt="fluxograma" src="https://github.com/user-attachments/assets/0699722b-7509-440d-a586-ce7cb46e2c63" />
 # AWS Kubernetes Observability Platform
 
 Plataforma de observabilidade em Kubernetes provisionada na AWS com **Amazon EKS v1.32** em `us-east-1`, rede isolada com sub-redes privadas e NAT Gateway, e stack de monitoramento baseada em `kube-prometheus-stack` (Prometheus e Grafana). O projeto também documenta o fluxo completo de publicação no GitHub, higiene de repositório e encerramento da infraestrutura (`terraform destroy`) para evitar custos contínuos.
